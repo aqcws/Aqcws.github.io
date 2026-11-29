@@ -156,3 +156,31 @@ html { scroll-behavior:smooth; scroll-padding-top:88px; }
 /* Names-only list: no temporary progress labels. */
 .upcoming-speaker-card { display: flex; align-items: center; min-height: 110px; }
 .upcoming-speaker-card h3 { margin: 0; }
+
+/* Public registration section and consistent cross-page registration navigation */
+.nav-links .nav-register {
+  display:inline-flex; align-items:center; justify-content:center;
+  padding:10px 18px; border-radius:999px;
+  background:#e9f2ff; color:#123e70 !important; font-weight:800;
+  white-space:nowrap; text-decoration:none;
+}
+.nav-links .nav-register:hover,.nav-links .nav-register:focus-visible { background:#fff; color:#092c51 !important; }
+.registration-section { background:#f2f6fb; scroll-margin-top:100px; }
+.registration-wrap { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(240px,.75fr); gap:clamp(28px,5vw,75px); align-items:center; }
+.registration-copy { min-width:0; }
+.registration-copy h2 { font-size:clamp(2rem,4vw,3rem); color:#132d50; line-height:1.13; margin:4px 0 15px; }
+.registration-lead { color:#40566e; line-height:1.65; font-size:1.08rem; margin-bottom:25px; }
+.registration-deadlines { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:15px; margin-bottom:28px; }
+.deadline { background:#fff; border:1px solid #d5e0ec; border-radius:14px; padding:19px; }
+.deadline span { display:block; font-size:.86rem; color:#506782; margin-bottom:7px; }
+.deadline strong { display:block; font-size:clamp(1rem,1.6vw,1.25rem); color:#152e50; }
+.registration-primary,.btn-register { display:inline-flex; align-items:center; justify-content:center; gap:9px; border-radius:9px; background:#1262a1 !important; color:white !important; padding:15px 25px; font-size:1rem; font-weight:800; text-decoration:none; box-shadow:0 6px 15px rgba(0,52,103,.13); }
+.registration-primary:hover,.btn-register:hover { background:#084875 !important; color:white !important; }
+.registration-note { margin:19px 0 0; color:#53657b; line-height:1.65; font-size:.89rem; max-width:650px; }
+.registration-qr { border:1px solid #d6e2ed; background:#fff; border-radius:19px; padding:22px; text-align:center; box-shadow:0 8px 26px rgba(10,44,77,.05); }
+.registration-qr img { display:block; max-width:100%; width:min(100%,290px); height:auto; margin:0 auto 15px; }
+.registration-qr p { color:#526680; margin:5px 0; }
+.registration-qr p strong { color:#1b3657; font-size:1.15rem; }
+.registration-qr a { display:inline-block; margin-top:10px; font-weight:700; color:#1262a1; }
+@media (max-width:950px) { .registration-wrap { grid-template-columns:1fr; } .registration-qr { max-width:380px; width:100%; justify-self:center; } }
+@media (max-width:550px) { .registration-deadlines { grid-template-columns:1fr; } .registration-primary { width:100%; text-align:center; } }
