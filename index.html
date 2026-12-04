@@ -13,7 +13,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="styles.css" rel="stylesheet"/>
 <link href="site-pages.css" rel="stylesheet"/>
-</head>
+<style id="aqc-fee-styles">
+/* Compact fee presentation, scoped to the application section */
+.registration-section .aqc-fees { margin: 0 0 23px; }
+.registration-section .aqc-fees h3 { margin: 0 0 12px; color: #152e50; font-size: 1.15rem; line-height: 1.3; }
+.registration-section .aqc-fee-grid { display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
+.registration-section .aqc-fee { display:flex; flex-direction:column; justify-content:space-between; gap: 7px; background:#fff; border: 1px solid #d5e0ec; border-radius:14px; padding: 18px 20px; }
+.registration-section .aqc-fee span { color: #506782; font-size: .92rem; line-height:1.45; }
+.registration-section .aqc-fee small { font-size: .82em; }
+.registration-section .aqc-fee strong { color: #152e50; font-size: clamp(1.65rem,2.4vw,2.05rem); font-weight:800; line-height:1.1; }
+@media (max-width: 580px) { .registration-section .aqc-fee-grid { grid-template-columns: 1fr; } }
+</style></head>
 <body class="home-page">
 <header class="site-header" id="top">
 <div class="container nav-wrap">
@@ -110,9 +120,14 @@
 <div class="registration-copy">
 <p class="section-kicker">Winter School 2027</p>
 <h2 id="registration-title">Applications are open</h2>
-<p class="registration-lead">Join us at the University of Oulu, Finland, from 15–19 March 2027.</p>
+<p class="registration-lead">Join us at the University of Oulu, Finland, from 15–19 March 2027.</p><div aria-label="Participation fees" class="aqc-fees">
+<h3>Participation fees</h3>
+<div class="aqc-fee-grid">
+<div class="aqc-fee"><span>Winter School participation</span><strong>€400</strong></div>
+<div class="aqc-fee"><span>Conference dinner <small>(optional)</small></span><strong>€50</strong></div>
+</div>
+</div>
 <div class="registration-deadlines">
-
 <div class="deadline" style="grid-column: 1 / -1;"><span>Applications close</span><strong>19 February 2027</strong></div>
 </div>
 <a class="registration-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScDhPrRSVXIOy99vLxgqs0DAyN-AoscM1XR8-H4sXxR0kDMZw/viewform?usp=dialog" rel="noopener noreferrer" target="_blank">Apply here <span aria-hidden="true">↗</span></a>
